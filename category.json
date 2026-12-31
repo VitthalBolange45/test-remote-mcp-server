@@ -1,0 +1,94 @@
+
+{
+    "categories": {
+        "Food & Dining": [
+            "Breakfast",
+            "Lunch",
+            "Dinner",
+            "Snacks",
+            "Groceries",
+            "Restaurant",
+            "Food Delivery"
+        ],
+        "Transportation": [
+            "Bus",
+            "Train",
+            "Taxi",
+            "Auto Rickshaw",
+            "Fuel",
+            "Vehicle Maintenance",
+            "Parking"
+        ],
+        "Shopping": [
+            "Clothing",
+            "Electronics",
+            "Accessories",
+            "Footwear",
+            "Household Items",
+            "Online Shopping"
+        ],
+        "Housing": [
+            "Rent",
+            "Electricity",
+            "Water Bill",
+            "Gas",
+            "Maintenance",
+            "Internet"
+        ],
+        "Health & Medical": [
+            "Medicines",
+            "Doctor Consultation",
+            "Hospital",
+            "Medical Tests",
+            "Health Insurance"
+        ],
+        "Education": [
+            "College Fees",
+            "School Fees",
+            "Books",
+            "Online Courses",
+            "Stationery",
+            "Examination Fees"
+        ],
+        "Entertainment": [
+            "Movies",
+            "OTT Subscription",
+            "Gaming",
+            "Events",
+            "Travel Entertainment"
+        ],
+        "Personal Care": [
+            "Haircut",
+            "Skincare",
+            "Salon",
+            "Personal Hygiene"
+        ],
+        "Travel": [
+            "Hotels",
+            "Flight",
+            "Train Tickets",
+            "Sightseeing",
+            "Travel Food"
+        ],
+        "Utilities & Bills": [
+            "Mobile Recharge",
+            "Internet Bill",
+            "Electricity Bill",
+            "Credit Card Bill",
+            "Subscriptions"
+        ],
+        "Financial": [
+            "Loan EMI",
+            "Bank Charges",
+            "Investment",
+            "Insurance",
+            "Interest Payment"
+        ],
+        "Other": [
+            "Gifts",
+            "Donations",
+            "Unexpected Expenses",
+            "Miscellaneous"
+        ]
+    }
+}
